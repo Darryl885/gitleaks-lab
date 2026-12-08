@@ -1,0 +1,10 @@
+title = "Gitleaks Lab"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "demo-secret"
+description = "Detection of laboratory secrets"
+regex = '''DEMO_SECRET_[A-Z][0-9]{15}'''
+secretGroup = 0
